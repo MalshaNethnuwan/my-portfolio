@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malsha Nethnuwan | Software Developer</title>
+<meta name="description" content="Portfolio of a Computer Engineering undergraduate and software developer.">
+<style>
+:root{--bg:#080c14;--panel:#111827;--panel2:#0d1421;--text:#e8eef8;--muted:#9aa9bd;--blue:#60a5fa;--cyan:#67e8f9;--border:rgba(148,163,184,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 5%,rgba(37,99,235,.15),transparent 38%),radial-gradient(ellipse at 85% 30%,rgba(8,145,178,.09),transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.container{width:min(1100px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(8,12,20,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:800;letter-spacing:.08em;font-size:1.15rem}.logo span{color:var(--blue)}.links{display:flex;gap:26px;font-size:.9rem;color:var(--muted)}.links a:hover{color:var(--blue)}
+.hero{min-height:85vh;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:50px;padding:90px 0 70px}.eyebrow{color:var(--cyan);font-size:.82rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.hero h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.1;letter-spacing:-.05em;margin:18px 0}.hero h1 span{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.08rem;max-width:600px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 19px;border:1px solid var(--border);border-radius:12px;font-weight:650;display:inline-flex;align-items:center;gap:9px;transition:.2s}.btn.primary{background:linear-gradient(110deg,#2563eb,#0891b2);border:0;color:white}.btn:hover{transform:translateY(-3px);border-color:var(--blue)}
+.hero-card{background:linear-gradient(145deg,rgba(17,24,39,.95),rgba(13,20,33,.9));border:1px solid var(--border);border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.28)}.terminal-head{display:flex;gap:7px;margin-bottom:20px}.dot{width:10px;height:10px;border-radius:50%;background:#64748b}.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9rem;color:#cbd5e1;line-height:2}.code .key{color:#7dd3fc}.code .str{color:#86efac}.code .purple{color:#c4b5fd}.code .comment{color:#64748b}
+section{padding:75px 0}.section-title{font-size:2rem;letter-spacing:-.03em;margin:0 0 12px}.section-sub{color:var(--muted);margin:0 0 34px}.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:24px}.panel{background:var(--panel);border:1px solid var(--border);border-radius:20px;padding:26px}.panel p{color:var(--muted)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:var(--panel2);border:1px solid var(--border);padding:18px;border-radius:16px}.stat strong{font-size:1.25rem;color:var(--blue);display:block}.stat span{color:var(--muted);font-size:.85rem}
+.skills{display:flex;flex-wrap:wrap;gap:12px}.skill{background:var(--panel);border:1px solid var(--border);padding:11px 15px;border-radius:12px;color:#dbeafe;font-size:.92rem;transition:.2s}.skill:hover{border-color:var(--blue);transform:translateY(-2px)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--border);padding:25px;border-radius:20px;transition:.25s}.project:hover{transform:translateY(-5px);border-color:rgba(96,165,250,.5)}.project-num{font-family:monospace;color:var(--cyan);font-size:.8rem}.project h3{font-size:1.2rem;margin:9px 0}.project p{color:var(--muted);font-size:.94rem}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tag{font-size:.75rem;color:#bfdbfe;border:1px solid rgba(96,165,250,.25);padding:5px 9px;border-radius:8px}
+.timeline{display:grid;gap:16px}.timeline-item{border-left:2px solid rgba(96,165,250,.4);padding:5px 0 5px 22px;position:relative}.timeline-item:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--blue);position:absolute;left:-6px;top:13px}.timeline-item h3{margin:0}.timeline-item small{color:var(--cyan)}.timeline-item p{margin:8px 0;color:var(--muted)}
+.contact-panel{text-align:center;padding:45px;background:linear-gradient(145deg,rgba(37,99,235,.14),rgba(8,145,178,.08));border:1px solid var(--border);border-radius:24px}.contact-panel p{color:var(--muted);max-width:650px;margin:12px auto 25px}
+footer{padding:30px 0;color:var(--muted);border-top:1px solid var(--border);font-size:.85rem}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:65px}.hero-card{max-width:550px}.about-grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.links{gap:12px;font-size:.8rem}.nav{height:auto;padding:17px 0;align-items:flex-start}.links{flex-wrap:wrap;justify-content:flex-end}}
+@media(max-width:500px){.links a:nth-child(2){display:none}.hero h1{font-size:2.7rem}.panel,.project{padding:20px}.contact-panel{padding:28px}}
+</style>
+</head>
+<body>
+<nav><div class="container nav"><a class="logo" href="#home">MN<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div></div></nav>
+<main class="container">
+<section class="hero" id="home">
+<div>
+<div class="eyebrow">Computer Engineering Undergraduate</div>
+<h1>Hi, I'm <span>Malsha</span><br>Software Developer.</h1>
+<p>Building practical software solutions through full-stack development, backend engineering and database technologies.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore Projects ↗</a><a class="btn" href="#contact">Let's Connect</a></div>
+</div>
+<div class="hero-card">
+<div class="terminal-head"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+<div class="code">
+<div><span class="comment">// developer profile</span></div>
+<div><span class="purple">const</span> developer = {</div>
+<div>&nbsp;&nbsp;name: <span class="str">"Malsha Nethnuwan"</span>,</div>
+<div>&nbsp;&nbsp;role: <span class="str">"Software Developer"</span>,</div>
+<div>&nbsp;&nbsp;focus: [</div>
+<div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Full Stack"</span>,</div>
+<div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Backend"</span>,</div>
+<div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Database"</span></div>
+<div>&nbsp;&nbsp;],</div>
+<div>&nbsp;&nbsp;learning: <span class="str">"AI & DevOps"</span></div>
+<div>};</div>
+<div><span class="key">console</span>.log(developer);</div>
+</div>
+</div>
+</section>
+<section id="about">
+<div class="eyebrow">About Me</div><h2 class="section-title">A little about my journey</h2><p class="section-sub">Engineering ideas into software.</p>
+<div class="about-grid"><div class="panel"><p>I'm a third-year B.Sc.Eng. (Hons.) Computer Engineering undergraduate at the University of Ruhuna. I enjoy developing software applications, working with backend systems, building full-stack web applications and managing databases.</p><p>I'm continuously expanding my knowledge in software engineering, machine learning, artificial intelligence and DevOps while collaborating on academic and practical projects.</p></div>
+<div class="stats"><div class="stat"><strong>Full Stack</strong><span>Web Application Development</span></div><div class="stat"><strong>Backend</strong><span>APIs & System Design</span></div><div class="stat"><strong>Database</strong><span>SQL & NoSQL</span></div><div class="stat"><strong>Exploring</strong><span>AI / ML & DevOps</span></div></div></div>
+</section>
+<section id="skills"><div class="eyebrow">Tech Stack</div><h2 class="section-title">Tools I work with</h2><p class="section-sub">Technologies and concepts I use and continue to learn.</p>
+<div class="skills">
+<span class="skill">Java</span><span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">Angular</span><span class="skill">Spring Boot</span><span class="skill">Node.js</span><span class="skill">REST APIs</span><span class="skill">SQL</span><span class="skill">PostgreSQL</span><span class="skill">MySQL</span><span class="skill">MongoDB</span><span class="skill">Python</span><span class="skill">Git</span><span class="skill">Docker</span><span class="skill">Jenkins</span><span class="skill">AWS</span><span class="skill">Machine Learning</span><span class="skill">AI</span>
+</div></section>
+<section id="projects"><div class="eyebrow">Selected Work</div><h2 class="section-title">Featured Projects</h2><p class="section-sub">A selection of academic and software engineering projects.</p>
+<div class="projects">
+<article class="project"><span class="project-num">01 / SOFTWARE ENGINEERING</span><h3>Automated Timetable Generation System</h3><p>A constraint-based university timetable system designed to reduce lecture and examination scheduling conflicts, considering lecturer availability, student groups, modules, venue constraints and examination requirements. Also includes an AI-powered assistant for examination-duty information.</p><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Python</span><span class="tag">OR-Tools</span><span class="tag">Next.js</span><span class="tag">SQL</span></div></article>
+<article class="project"><span class="project-num">02 / MACHINE LEARNING</span><h3>HIGGS Boson Signal Detection</h3><p>Classification project to distinguish Higgs boson signal events from background events. Analyzed an 11-million-event dataset with 28 numerical features, and evaluated five machine-learning models for performance and computational efficiency.</p><div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Decision Trees</span><span class="tag">Data Analysis</span></div></article>
+<article class="project"><span class="project-num">03 / FULL STACK & DEVOPS</span><h3>Online Insurance Claim Management System</h3><p>A full-stack web application to streamline insurance claim submission, processing and tracking, with secure REST APIs, JWT authentication and CI/CD deployment.</p><div class="tags"><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">AWS</span></div></article>
+<article class="project"><span class="project-num">04 / QUALITY ASSURANCE</span><h3>UniCheck – QA & Testing</h3><p>Black-box testing assignment involving test case design, Postman API testing and validation of authentication workflows.</p><div class="tags"><span class="tag">QA</span><span class="tag">Postman</span><span class="tag">Test Cases</span><span class="tag">API Testing</span></div></article>
+</div></section>
+<section id="achievements"><div class="eyebrow">Achievements</div><h2 class="section-title">Highlights</h2><p class="section-sub">Academic, innovation and sporting milestones.</p><div class="panel timeline">
+<div class="timeline-item"><h3>6th Place – Startup Spark AgriTech</h3><small>2026 · IESL, HNB, Keells & DeepTec</small><p>Team EcoRise earned 6th place for an innovation with sustainable-agriculture potential.</p></div>
+<div class="timeline-item"><h3>University Colours – Hockey</h3><small>2024, 2026</small><p>Champions at the Inter-University Games Hockey Championship.</p></div>
+<div class="timeline-item"><h3>Junior National / Combined University Hockey</h3><small>2025</small><p>Represented the Junior National Hockey Team and the Combined Universities Men's Hockey Team; received National Colours. Also secured 3rd Runner-Up at SLUG 2025.</p></div>
+<div class="timeline-item"><h3>Certifications</h3><small>Machine Learning & AI</small><p>AI Agent Course – Hugging Face; Intro to Machine Learning.</p></div></div>
+<div style="margin-top:36px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
+<div><h3 style="margin:0">More from GitHub</h3><p class="section-sub" style="margin:5px 0 0">Public repositories loaded directly from my GitHub profile.</p></div>
+<a class="btn" href="https://github.com/MalshaNethnuwan?tab=repositories" target="_blank" rel="noopener">All repositories ↗</a>
+</div>
+<div id="github-repos" class="projects" style="margin-top:20px"><div class="project"><p>Loading public repositories…</p></div></div>
+</section>
+<section id="experience"><div class="eyebrow">Leadership & Activities</div><h2 class="section-title">Experience beyond code</h2><p class="section-sub">Teamwork, communication and leadership.</p>
+<div class="panel timeline">
+<div class="timeline-item"><h3>PR Leader – REDCYPER 3.0</h3><small>2026</small><p>Public relations leadership for a software and cybersecurity competition.</p></div>
+<div class="timeline-item"><h3>PR Team Member – Eminence 5.0 | IEEE WIE</h3><small>2025 · IEEE Student Branch, University of Ruhuna</small><p>Contributed to public relations activities and event coordination.</p></div>
+</div></section>
+<section id="contact"><div class="contact-panel"><div class="eyebrow">Get in Touch</div><h2 class="section-title">Let's connect.</h2><p>Interested in collaborating, discussing software projects or connecting about opportunities? Feel free to reach out.</p><div class="actions" style="justify-content:center"><a class="btn primary" href="mailto:mnethnuwanbus@gmail.com">Email Me ↗</a><a class="btn" href="https://github.com/MalshaNethnuwan" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/in/malsha-nethnuwan-8139b92b1/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></section>
+</main>
+<footer><div class="container footer"><span>© 2026 Malsha Nethnuwan</span><span>Designed & built with care.</span></div></footer>
+<script>
+(async function(){
+ const root=document.getElementById('github-repos');
+ try{
+  const res=await fetch('https://api.github.com/users/MalshaNethnuwan/repos?sort=updated&per_page=100');
+  if(!res.ok) throw new Error('GitHub API unavailable');
+  const repos=await res.json();
+  const chosen=repos.filter(r=>!r.fork).sort((a,b)=>new Date(b.updated_at)-new Date(a.updated_at)).slice(0,8);
+  if(!chosen.length){root.innerHTML='<div class="project"><p>No repositories found.</p></div>';return;}
+  root.innerHTML=chosen.map(r=>`<article class="project"><span class="project-num">GITHUB REPOSITORY</span><h3>${r.name.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}</h3><p>${(r.description||'Public project repository.').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}</p><div class="tags"><span class="tag">${r.language||'Code'}</span>${r.stargazers_count?`<span class="tag">★ ${r.stargazers_count}</span>`:''}<span class="tag">Updated ${new Date(r.updated_at).toLocaleDateString()}</span></div><div class="actions"><a class="btn primary" href="${r.html_url}" target="_blank" rel="noopener">View Code ↗</a>${r.homepage?`<a class="btn" href="${r.homepage}" target="_blank" rel="noopener">Live Demo ↗</a>`:''}</div></article>`).join('');
+ }catch(e){root.innerHTML='<div class="project"><p>Could not load repositories right now. Visit my GitHub profile to explore all projects.</p><a class="btn" href="https://github.com/MalshaNethnuwan" target="_blank" rel="noopener">GitHub ↗</a></div>';}
+})();
+</script>
+</body>
+</html>
